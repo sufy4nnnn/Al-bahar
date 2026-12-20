@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <title>
+   Checkout | Al-Bahar
+  </title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+ </head>
+ <body>
+  <div class="topbar">
+   Quality Spices & Masalas &bull; Prices in OMR
+  </div>
+  <header>
+   <div class="container nav-wrap">
+    <a class="logo" href="index.html">
+     <span>
+      AB
+     </span>
+     Al-Bahar
+    </a>
+    <nav id="nav">
+     <a class="" href="index.html">
+      Home
+     </a>
+     <a class="" href="products.html">
+      Products
+     </a>
+     <a class="" href="about.html">
+      About
+     </a>
+     <a class="" href="contact.html">
+      Contact
+     </a>
+     <a class="cart-link active" href="cart.html">
+      Cart
+      <span class="cart-count">
+       0
+      </span>
+     </a>
+    </nav>
+    <button aria-label="Menu" id="burger">
+     ☰
+    </button>
+   </div>
+  </header>
+  <div class="page-head">
+   <div class="container">
+    <h1>
+     Checkout
+    </h1>
+    <p>
+     Almost there
+    </p>
+   </div>
+  </div>
+  <section>
+   <div class="container cart-layout" id="checkoutLayout">
+    <form id="checkoutForm">
+     <div class="form-box">
+      <h3 class="form-title">
+       <span>
+        1
+       </span>
+       Contact & Delivery
+      </h3>
+      <div class="form-grid">
+       <div class="field">
+        <label>
+         Full Name
+        </label>
+        <input class="input" placeholder="Your name" required>
+       </div>
+       <div class="field">
+        <label>
+         Phone
+        </label>
+        <input class="input" placeholder="+968 ..." required type="tel">
+       </div>
+       <div class="field full">
+        <label>
+         Email (optional)
+        </label>
+        <input class="input" placeholder="you@example.com" type="email">
+       </div>
+       <div class="field">
+        <label>
+         City
+        </label>
+        <input class="input" required>
+       </div>
+       <div class="field">
+        <label>
+         Area / Wilayat
+        </label>
+        <input class="input" required>
+       </div>
+       <div class="field full">
+        <label>
+         Full Address
+        </label>
+        <textarea class="input" placeholder="House no, street, landmark" required rows="3"></textarea>
+       </div>
+       <div class="field full">
+        <label>
+         Order Notes (optional)
+        </label>
+        <textarea class="input" rows="2"></textarea>
+       </div>
+      </div>
+     </div>
+     <div class="form-box">
+      <h3 class="form-title">
+       <span>
+        2
+       </span>
+       Payment Method
+      </h3>
+      <div class="pay-options">
+       <label class="choice">
+        <input checked name="pay" type="radio">
+        <span class="c-name">
+         Cash on Delivery
+        </span>
+       </label>
+       <label class="choice">
+        <input name="pay" type="radio">
+        <span class="c-name">
+         Bank Transfer
+        </span>
+       </label>
+      </div>
+      <button class="btn block" style="margin-top:24px" type="submit">
+       Place Order
+      </button>
+     </div>
+    </form>
+    <aside class="summary">
+     <h3>
+      Your Order
+     </h3>
+     <div id="orderList">
+     </div>
+     <div class="line total" style="margin-top:10px">
+      <span>
+       Total
+      </span>
+      <span id="total">
+       0.000 OMR
+      </span>
+     </div>
+    </aside>
+   </div>
+  </section>
+  <footer>
+   <div class="container footer-grid">
+    <div>
+     <h4>
+      Al-Bahar
+     </h4>
+     <p>
+      Premium spices, masalas, coffee and tea. Bringing authentic taste to your kitchen.
+     </p>
+    </div>
+    <div>
+     <h4>
+      Quick Links
+     </h4>
+     <a href="index.html">
+      Home
+     </a>
+     <a href="products.html">
+      Products
+     </a>
+     <a href="about.html">
+      About Us
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </div>
+    <div>
+     <h4>
+      Customer
+     </h4>
+     <a href="cart.html">
+      My Cart
+     </a>
+     <a href="checkout.html">
+      Checkout
+     </a>
+     <a href="faq.html">
+      FAQ
+     </a>
+     <a href="policy.html">
+      Shipping & Returns
+     </a>
+    </div>
+    <div>
+     <h4>
+      Contact
+     </h4>
+     <p>
+      📍 Your address here
+     </p>
+     <p>
+      📞 +968 0000 0000
+     </p>
+     <p>
+      ✉️ info@albahar.com
+     </p>
+    </div>
+   </div>
+   <div class="copyright">
+    &copy; 2026 Al-Bahar. All rights reserved.
+   </div>
+  </footer>
+  <div id="modal">
+   <div class="modal-box" id="modalContent">
+   </div>
+  </div>
+  <script src="js/products.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>

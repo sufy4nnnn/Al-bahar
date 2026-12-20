@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <title>
+   Products | Al-Bahar
+  </title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+ </head>
+ <body>
+  <div class="topbar">
+   Quality Spices & Masalas &bull; Prices in OMR
+  </div>
+  <header>
+   <div class="container nav-wrap">
+    <a class="logo" href="index.html">
+     <span>
+      AB
+     </span>
+     Al-Bahar
+    </a>
+    <nav id="nav">
+     <a class="" href="index.html">
+      Home
+     </a>
+     <a class="active" href="products.html">
+      Products
+     </a>
+     <a class="" href="about.html">
+      About
+     </a>
+     <a class="" href="contact.html">
+      Contact
+     </a>
+     <a class="cart-link" href="cart.html">
+      Cart
+      <span class="cart-count">
+       0
+      </span>
+     </a>
+    </nav>
+    <button aria-label="Menu" id="burger">
+     ☰
+    </button>
+   </div>
+  </header>
+  <div class="page-head">
+   <div class="container">
+    <h1>
+     Our Products
+    </h1>
+    <p>
+     Spices, masalas, coffee & tea
+    </p>
+   </div>
+  </div>
+  <section>
+   <div class="container">
+    <div class="toolbar">
+     <div class="filters">
+      <button class="filter active" data-cat="All">
+       All
+      </button>
+      <button class="filter" data-cat="Masala">
+       Masala
+      </button>
+      <button class="filter" data-cat="Coffee & Tea">
+       Coffee & Tea
+      </button>
+      <button class="filter" data-cat="Food">
+       Food
+      </button>
+     </div>
+     <input id="search" placeholder="Search products...">
+    </div>
+    <div class="grid" id="productGrid">
+     <article class="card" data-cat="Masala" data-id="1" data-name="Al-Bahar Al-Makhlout (Mixed Spices)">
+      <div class="card-img">
+       <img alt="Al-Bahar Al-Makhlout (Mixed Spices)" onerror="this.style.display='none'" src="./images/Mixed Spices.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Al-Bahar Al-Makhlout (Mixed Spices)
+       </h3>
+       <p class="card-desc">
+        Suitable for all types of dishes. Spicy & Normal.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        1.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(1)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="2" data-name="Biryani Masala">
+      <div class="card-img">
+       <img alt="Biryani Masala" onerror="this.style.display='none'" src="./images/Biryani Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Biryani Masala
+       </h3>
+       <p class="card-desc">
+        Rich, aromatic blend for perfect biryani.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        2.000 OMR
+       </div>
+       <button class="btn block" onclick="openModal(2)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="3" data-name="Kabsa Masala">
+      <div class="card-img">
+       <img alt="Kabsa Masala" onerror="this.style.display='none'" src="./images/Kabsa Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Kabsa Masala
+       </h3>
+       <p class="card-desc">
+        Traditional kabsa spice mix.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        2.000 OMR
+       </div>
+       <button class="btn block" onclick="openModal(3)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="4" data-name="Curry Masala">
+      <div class="card-img">
+       <img alt="Curry Masala" onerror="this.style.display='none'" src="./images/Curry Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Curry Masala
+       </h3>
+       <p class="card-desc">
+        Everyday curry blend with full flavour.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        2.000 OMR
+       </div>
+       <button class="btn block" onclick="openModal(4)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="5" data-name="Chicken, Meat & Fish Masala">
+      <div class="card-img">
+       <img alt="Chicken, Meat & Fish Masala" onerror="this.style.display='none'" src="./images/Chicken, Meat & Fish Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Chicken, Meat & Fish Masala
+       </h3>
+       <p class="card-desc">
+        One masala for chicken, meat and fish.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        1.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(5)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="6" data-name="Al-Qabooli Al-Makshoud Masala">
+      <div class="card-img">
+       <img alt="Al-Qabooli Al-Makshoud Masala" onerror="this.style.display='none'" src="./images/Al-Qabooli Al-Makshoud Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Al-Qabooli Al-Makshoud Masala
+       </h3>
+       <p class="card-desc">
+        Special masala for Qabooli.
+       </p>
+       <div class="card-price">
+        <small>
+         From
+        </small>
+        1.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(6)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Masala" data-id="7" data-name="Barbecue Masala">
+      <div class="card-img">
+       <img alt="Barbecue Masala" onerror="this.style.display='none'" src="./images/Barbecue Masala.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Masala
+       </span>
+       <h3 class="card-title">
+        Barbecue Masala
+       </h3>
+       <p class="card-desc">
+        Bold barbecue seasoning for grills.
+       </p>
+       <div class="card-price">
+        3.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(7)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Coffee & Tea" data-id="8" data-name="Coffee">
+      <div class="card-img">
+       <img alt="Coffee" onerror="this.style.display='none'" src="./images/Premium Coffee.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Coffee & Tea
+       </span>
+       <h3 class="card-title">
+        Coffee
+       </h3>
+       <p class="card-desc">
+        Freshly packed coffee.
+       </p>
+       <div class="card-price">
+        3.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(8)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Food" data-id="9" data-name="Maggi">
+      <div class="card-img">
+       <img alt="Maggi" onerror="this.style.display='none'" src="./images/maggi.png">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Food
+       </span>
+       <h3 class="card-title">
+        Maggi
+       </h3>
+       <p class="card-desc">
+        Quick and tasty Maggi.
+       </p>
+       <div class="card-price">
+        2.500 OMR
+       </div>
+       <button class="btn block" onclick="openModal(9)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Coffee & Tea" data-id="10" data-name="Karak Tea Mix (Ready-Made)">
+      <div class="card-img">
+       <img alt="Karak Tea Mix (Ready-Made)" onerror="this.style.display='none'" src="./images/Karak Tea Mix.jpeg">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Coffee & Tea
+       </span>
+       <h3 class="card-title">
+        Karak Tea Mix (Ready-Made)
+       </h3>
+       <p class="card-desc">
+        Ready-made karak tea mix, just add hot water or milk.
+       </p>
+       <div class="card-price">
+        3.000 OMR
+       </div>
+       <button class="btn block" onclick="openModal(10)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+     <article class="card" data-cat="Coffee & Tea" data-id="11" data-name="Black Tea">
+      <div class="card-img">
+       <img alt="Black Tea" onerror="this.style.display='none'" src="./images/Black tea.jpeg">
+      </div>
+      <div class="card-body">
+       <span class="card-tag">
+        Coffee & Tea
+       </span>
+       <h3 class="card-title">
+        Black Tea
+       </h3>
+       <p class="card-desc">
+        Strong, classic black tea.
+       </p>
+       <div class="card-price">
+        3.000 OMR
+       </div>
+       <button class="btn block" onclick="openModal(11)">
+        Add to Cart
+       </button>
+      </div>
+     </article>
+    </div>
+    <p class="no-result" id="noResult">
+     No products found.
+    </p>
+   </div>
+  </section>
+  <footer>
+   <div class="container footer-grid">
+    <div>
+     <h4>
+      Al-Bahar
+     </h4>
+     <p>
+      Premium spices, masalas, coffee and tea. Bringing authentic taste to your kitchen.
+     </p>
+    </div>
+    <div>
+     <h4>
+      Quick Links
+     </h4>
+     <a href="index.html">
+      Home
+     </a>
+     <a href="products.html">
+      Products
+     </a>
+     <a href="about.html">
+      About Us
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </div>
+    <div>
+     <h4>
+      Customer
+     </h4>
+     <a href="cart.html">
+      My Cart
+     </a>
+     <a href="checkout.html">
+      Checkout
+     </a>
+     <a href="faq.html">
+      FAQ
+     </a>
+     <a href="policy.html">
+      Shipping & Returns
+     </a>
+    </div>
+    <div>
+     <h4>
+      Contact
+     </h4>
+     <p>
+      📍 Your address here
+     </p>
+     <p>
+      📞 +968 0000 0000
+     </p>
+     <p>
+      ✉️ info@albahar.com
+     </p>
+    </div>
+   </div>
+   <div class="copyright">
+    &copy; 2026 Al-Bahar. All rights reserved.
+   </div>
+  </footer>
+  <div id="modal">
+   <div class="modal-box" id="modalContent">
+   </div>
+  </div>
+  <script src="js/products.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>
